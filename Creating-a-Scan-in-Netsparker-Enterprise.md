@@ -1,4 +1,4 @@
-Netsparker enables you to begin scanning web applications immediately, by selecting the default scan settings.
+Netsparker enables you to begin scanning web applications immediately by selecting the default scan settings.
 
 In Netsparker Enterprise, there are two ways to launch a scan:
 * You can launch a scan from a shortcut located next to [Your Name].
