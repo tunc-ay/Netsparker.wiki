@@ -1,5 +1,3 @@
-# Creating a Scan in Netsparker Enterprise #
-
 Netsparker enables you to begin scanning web applications immediately, by selecting the default scan settings.
 
 In Netsparker Enterprise, there are two ways to launch a scan:
